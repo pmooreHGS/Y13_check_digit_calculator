@@ -32,7 +32,7 @@
 
                 }
 
-            }while (uInput.Length != 12 || string.IsNullOrEmpty(uInput) || !uInput.All(char.IsDigit));
+            }while (string.IsNullOrEmpty(uInput) || uInput.Length != 12 || !uInput.All(char.IsDigit));
 
             ////2. CALCULATE PARTIAL SUM AND CHECK DIGIT
             for (int i = 0; i < 12; i++)
